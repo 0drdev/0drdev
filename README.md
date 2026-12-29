@@ -1,73 +1,28 @@
-<!--
-  Perfil de GitHub de 0DRDEV · Daniel Ramírez Duque
-  Marca: ›0dr.dev — "Cero barreras en el desarrollo digital"
-  Estética de terminal · Pine + Ember · IBM Plex Mono/Sans · Accesibilidad primero.
-  Reglas: Ember solo sobre Pine · nunca comunicar solo con color · alt en toda imagen.
--->
-
 <p align="center">
-  <img src="./assets/header.svg" alt="0dr.dev — Cero barreras en el desarrollo digital. Daniel Ramírez Duque, Pereira, Colombia." width="100%">
+  <a href="https://0dr.dev">
+    <picture>
+      <source media="(prefers-color-scheme: dark)" srcset="./assets/encabezado-oscuro.svg">
+      <img src="./assets/encabezado-claro.svg" alt="0drdev. Cero barreras en el desarrollo digital. Ir a 0dr.dev" width="100%">
+    </picture>
+  </a>
 </p>
 
-<p align="center">
-  <a href="https://0drdev.vercel.app/"><img alt="Sitio web 0dr.dev" src="https://img.shields.io/badge/0dr.dev-0E1E16?style=for-the-badge&labelColor=0E1E16&color=FF4D4D&logo=firefoxbrowser&logoColor=FF4D4D"></a>
-  <a href="https://www.linkedin.com/in/0drdev/"><img alt="LinkedIn: in/0drdev" src="https://img.shields.io/badge/LinkedIn-0E1E16?style=for-the-badge&logo=linkedin&logoColor=E6EAE4"></a>
-  <a href="https://instagram.com/0drdev"><img alt="Instagram: @0drdev" src="https://img.shields.io/badge/Instagram-0E1E16?style=for-the-badge&logo=instagram&logoColor=E6EAE4"></a>
-  <a href="https://x.com/0drdev"><img alt="X (Twitter): @0drdev" src="https://img.shields.io/badge/X-0E1E16?style=for-the-badge&logo=x&logoColor=E6EAE4"></a>
-  <a href="mailto:danielramirezduque1@gmail.com"><img alt="Correo" src="https://img.shields.io/badge/Escríbeme-0E1E16?style=for-the-badge&logo=maildotru&logoColor=E6EAE4"></a>
-</p>
+Soy **Daniel Ramírez**, ingeniero de sistemas en Pereira, Colombia. Construyo webs accesibles, automatizo tareas con IA y capacito a personas y equipos.
 
----
+0drdev se dice «cero-de-erre-dev». El cero es por cero barreras: webs que cualquiera puede usar e IA que cualquiera puede aprender.
 
-```bash
-$ 0dr.dev init
-```
+**[0dr.dev](https://0dr.dev)** · [Instagram](https://www.instagram.com/0drdev/) · [LinkedIn](https://www.linkedin.com/in/0drdev/) · [X](https://x.com/0drdev) · [hola@0dr.dev](mailto:hola@0dr.dev)
 
-Hola 👋 Soy **Daniel Ramírez Duque** (`@0drdev`), ingeniero de Sistemas y Telecomunicaciones
-en **Pereira, Colombia**. Construyo **web accesible**, **automatización** e **IA aplicada** — y lo
-explico como lo haría un buen profesor: cercano, directo y sin jerga.
+## Qué hago
 
-El **0** de la marca significa _cero barreras_, en doble sentido: **para las personas**
-(web usable por todos) y **del conocimiento** (que cualquiera pueda aprender a construir con IA).
+- **Webs accesibles.** Sitios y landing pages que cualquier persona puede usar, listos para crecer. Sigo las WCAG 2.1, las pautas internacionales de accesibilidad web.
+- **Automatización con IA.** Flujos en n8n y asistentes que se encargan del trabajo repetitivo.
+- **Capacitación en IA.** Formación práctica en Claude, ChatGPT, Gemini, NotebookLM y otras herramientas.
 
-> **Accesibilidad de verdad, no solo en el papel.** Llevo **5,5 años ejerciéndola a diario** dentro
-> de un entorno regulado (Universidad Tecnológica de Pereira): **WCAG 2.1 AA** + **Ley 1712 / MinTIC**.
+## Experiencia
 
-### `›` En qué trabajo
+Desde 2021 construyo sitios web institucionales en la Universidad Tecnológica de Pereira. Allí aplico las WCAG 2.1 para que cualquier persona pueda usarlos.
 
-- 🌐 **Sitios y portafolios accesibles** — inclusivos desde el diseño, listos para escalar a IA.
-- ⚙️ **Automatización de procesos** — con **n8n** y afines: menos trabajo repetitivo, más tiempo.
-- 🤖 **IA aplicada** — integraciones y flujos prácticos con **Claude, ChatGPT y Gemini**.
-- 🛡️ **Consultoría y auditoría** — de requisito legal (Ley 1712) a una web realmente usable.
-- 🎓 **Capacitaciones personalizadas** — para dar el salto a la IA, la automatización y el desarrollo.
+## Hablemos
 
-### `›` Con qué construyo
-
-<p>
-  <img alt="JavaScript" src="https://img.shields.io/badge/JavaScript-0E1E16?style=flat-square&logo=javascript&logoColor=FF4D4D">
-  <img alt="TypeScript" src="https://img.shields.io/badge/TypeScript-0E1E16?style=flat-square&logo=typescript&logoColor=FF4D4D">
-  <img alt="Node.js" src="https://img.shields.io/badge/Node.js-0E1E16?style=flat-square&logo=nodedotjs&logoColor=FF4D4D">
-  <img alt="HTML5" src="https://img.shields.io/badge/HTML5-0E1E16?style=flat-square&logo=html5&logoColor=FF4D4D">
-  <img alt="CSS3" src="https://img.shields.io/badge/CSS3-0E1E16?style=flat-square&logo=css3&logoColor=FF4D4D">
-  <img alt="n8n" src="https://img.shields.io/badge/n8n-0E1E16?style=flat-square&logo=n8n&logoColor=FF4D4D">
-  <img alt="Accesibilidad WCAG 2.1" src="https://img.shields.io/badge/WCAG_2.1-0E1E16?style=flat-square&logo=accessibleicon&logoColor=FF4D4D">
-  <img alt="Claude" src="https://img.shields.io/badge/Claude-0E1E16?style=flat-square&logo=anthropic&logoColor=FF4D4D">
-</p>
-
-### `›` Prueba social
-
-**[All You Can Stitch](https://allyoucanstitch.com/)** — tapicería artesanal y restauración de muebles en Troutman, Carolina del
-Norte (USA). Le construí su presencia web para posicionar la marca: mi primer cliente, y ya internacional.
-👉 _Tu proyecto puede ser el próximo caso._
-
----
-
-### `›` Para quién construyo
-
-| Emprendes o tienes pyme                                           | Universidad o entidad pública                              | Quieres aprender IA                                              |
-| ----------------------------------------------------------------- | ---------------------------------------------------------- | ---------------------------------------------------------------- |
-| Una web accesible no es un gasto: son más clientes y más alcance. | Del requisito legal (Ley 1712) a una web realmente usable. | De _"no sé por dónde empezar"_ a construir y automatizar con IA. |
-
-<p align="center">
-  <sub><b>0DRDEV</b> · <code>›0dr.dev</code> · <a href="https://0drdev.vercel.app/">0drdev.vercel.app</a> · Hecho accesible desde Pereira, Colombia</sub>
-</p>
+¿Un proceso que quita tiempo o una web que no todos pueden usar? El correo es [hola@0dr.dev](mailto:hola@0dr.dev).
